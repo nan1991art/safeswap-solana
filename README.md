@@ -1,4 +1,3 @@
-Warning: fs was declared with const; use let for reassignable variables.
 # SafeSwap — Plain-English Solana Pre-Swap Safety Check
 
 **SafeSwap** is a simple, everyday consumer companion for Solana built for the **Superteam × CoinGecko Long Tail Hackathon (Consumer Apps Track)**.
